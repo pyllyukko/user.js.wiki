@@ -33,5 +33,24 @@ user_pref("browser.pocket.enabled", false);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| toolkit.telemetry.enabled | Cell   | Cell  | |
+| toolkit.telemetry.unified | Center | Right | | 
+| experiments.supported | Cell   | Cell  | |
+| experiments.enabled | Center | Right | | 
+| privacy.trackingprotection.enabled | Cell   | Cell  | |
+| privacy.trackingprotection.pbmode.enabled | Center | Right | | 
+| pdfjs.disabled | Cell   | Cell  | |
+| datareporting.healthreport.uploadEnabled | Center | Right | | 
+| datareporting.healthreport.service.enabled | Cell   | Cell  | |
+| datareporting.policy.dataSubmissionEnabled | Center | Right | | 
+| browser.newtabpage.enhanced | Cell   | Cell  | |
+| browser.newtab.preload | Center | Right | | 
+| browser.newtabpage.directory.ping | Cell   | Cell  | |
+| browser.newtabpage.directory.source | Center | Right | | 
+| browser.selfsupport.url | Cell   | Cell  | |
+| loop.enabled | Center | Right | | 
+| app.update.aut | Cell   | Cell  | |
+| browser.safebrowsing.enabled | Center | Right | | 
+| browser.safebrowsing.malware.enabled | Center | Right | | 
+| browser.safebrowsing.downloads.remote.enabled | Center | Right | | 
+| browser.pocket.enabled | Center | Right | | 
