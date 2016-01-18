@@ -30,7 +30,7 @@ user_pref("network.cookie.thirdparty.sessionOnly", true);
 | [privacy.donottrackheader.enabled](https://dnt-dashboard.mozilla.org) | Center | Right | | 
 | [network.http.sendRefererHeader](http://kb.mozillazine.org/Network.http.sendRefererHeader#0) | Cell   | Cell  | |
 | [network.http.referer.spoofSource](https://bugzilla.mozilla.org/show_bug.cgi?id=822869) | Center | Right | | 
-| network.http.sendSecureXSiteReferre | Cell   | Cell  | |
+| network.http.sendSecureXSiteReferrer | Cell   | Cell  | |
 | [network.cookie.cookieBehavior](http://kb.mozillazine.org/Network.cookie.cookieBehavior#1) | Center | Right | | 
 | [network.cookie.thirdparty.sessionOnly](http://kb.mozillazine.org/Network.cookie.thirdparty.sessionOnly) | Cell   | Cell  | |
 | general.useragent.override | Center | Right | | 
