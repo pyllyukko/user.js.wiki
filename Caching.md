@@ -6,7 +6,7 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+```javascript
 user_pref("browser.sessionstore.postdata", 0);
 user_pref("browser.sessionstore.enabled", false);
 user_pref("browser.cache.offline.enable", false);
