@@ -20,11 +20,11 @@ user_pref("extensions.blocklist.enabled", true);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| xpinstall.signatures.required | Cell   | Cell  | |
-| extensions.getAddons.cache.enabled | Center | Right | | 
-| plugin.state.flash | Cell   | Cell  | |
+| xpinstall.signatures.required | Cell   | Cell  | 40 |
+| [extensions.getAddons.cache.enabled](https://blog.mozilla.org/addons/how-to-opt-out-of-add-on-metadata-updates/) | Center | Right | | 
+| plugin.state.flash | Cell   | Cell  | 23 |
 | plugin.state.libgnome-shell-browser-plugin | Center | Right | | 
-| media.gmp-provider.enabled | Cell   | Cell  | |
-| plugins.click_to_play | Center | Right | | 
-| extensions.update.enabled | Cell   | Cell  | |
-| extensions.blocklist.enabled | Center | Right | | 
+| [media.gmp-provider.enabled](http://forums.mozillazine.org/viewtopic.php?p=13845077&sid=28af2622e8bd8497b9113851676846b1#p13845077) | Cell   | Cell  | |
+| [plugins.click_to_play](https://wiki.mozilla.org/Firefox/Click_To_Play) | Center | Right | | 
+| [extensions.update.enabled](https://blog.mozilla.org/addons/how-to-turn-off-add-on-updates/) | Cell   | Cell  | |
+| [extensions.blocklist.enabled](http://kb.mozillazine.org/Extensions.blocklist.enabled) | Center | Right | | 
