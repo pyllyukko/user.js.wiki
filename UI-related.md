@@ -29,13 +29,13 @@ user_pref("security.ask_for_password", 0);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| dom.event.contextmenu.enabled | Cell   | Cell  | |
-| browser.download.folderList | Center | Right | | 
+| [dom.event.contextmenu.enabled](http://kb.mozillazine.org/About:config_entries) | Cell   | Cell  | |
+| [browser.download.folderList](https://developer.mozilla.org/en-US/docs/Download_Manager_preferences) | Center | Right | | 
 | [browser.download.useDownloadDir](https://developer.mozilla.org/en/Download_Manager_preferences) | Cell   | Cell  | |
 | [browser.newtabpage.enabled](https://wiki.mozilla.org/Privacy/Reviews/New_Tab) | Center | Right | | 
 | [browser.newtab.url](https://support.mozilla.org/en-US/kb/new-tab-page-show-hide-and-customize-top-sites#w_how-do-i-turn-the-new-tab-page-off) | Cell   | Cell  | |
 | [plugins.update.notifyUser](https://wiki.mozilla.org/Firefox3.6/Plugin_Update_Awareness_Security_Review) | Center | Right | | 
-| plugins.hide_infobar_for_outdated_plugin | Cell   | Cell  | |
+| [plugins.hide_infobar_for_outdated_plugin](http://forums.mozillazine.org/viewtopic.php?f=8&t=2490287) | Cell   | Cell  | 35 |
 | security.warn_entering_weak | Cell   | Cell  | |
 | [network.IDN_show_punycode](http://kb.mozillazine.org/Network.IDN_show_punycode) | Cell   | Cell  | |
 | [browser.urlbar.autoFill](http://kb.mozillazine.org/About:config_entries#Browser) | Center | Right | | 
@@ -44,6 +44,6 @@ user_pref("security.ask_for_password", 0);
 | [layout.css.visited_links_enabled](https://blog.mozilla.org/security/2010/03/31/plugging-the-css-history-leak/) | Cell   | Cell  | |
 | [browser.urlbar.autocomplete.enabled](http://kb.mozillazine.org/Disabling_autocomplete_-_Firefox#Firefox_3.5) | Center | Right | | 
 | [signon.autofillForms](http://kb.mozillazine.org/Signon.autofillForms) | Cell   | Cell  | |
-| browser.shell.checkDefaultBrowser | Center | Right | | 
+| [browser.shell.checkDefaultBrowser](http://kb.mozillazine.org/About:config_entries#Browser) | Center | Right | | 
 | [security.ssl.warn_missing_rfc5746](https://developer.mozilla.org/en/Preferences/Mozilla_preferences_for_uber-geeks) | Cell   | Cell  | |
-| security.ask_for_password | Center | Right | | 
+| [security.ask_for_password](http://kb.mozillazine.org/About:config_entries#Security.) | Center | Right | | 
