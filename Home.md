@@ -52,6 +52,7 @@ Firefox exploits
 Firefox features and components
 ---------
 
+Here are settings which directly affects Firefox integrated features and components that are available for everyone. 
 
 Firefox vulnerabilities
 ---------
