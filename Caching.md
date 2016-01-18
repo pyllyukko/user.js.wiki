@@ -43,5 +43,34 @@ user_pref("browser.pagethumbnails.capturing_disabled", true);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| browser.sessionstore.postdata| Cell   | Cell  | |
+| browser.sessionstore.enabled| Center | Right | | 
+| browser.cache.offline.enable| Center | Right | |
+| browser.privatebrowsing.autostart| Center | Right | |
+| extensions.ghostery.privateBrowsing| Center | Right | |
+| privacy.sanitize.sanitizeOnShutdown | Center | Right | |
+| privacy.clearOnShutdown.cache | Center | Right | |
+| privacy.clearOnShutdown.cookies | Center | Right | |
+| privacy.clearOnShutdown.downloads | Center | Right | |
+| privacy.clearOnShutdown.formdata| Center | Right | |
+| privacy.clearOnShutdown.history | Center | Right | |
+| privacy.clearOnShutdown.offlineApps | Center | Right | |
+| privacy.clearOnShutdown.passwords | Center | Right | |
+| privacy.clearOnShutdown.sessions | Center | Right | |
+| privacy.clearOnShutdown.siteSettings | Center | Right | |
+| places.history.enabled | Center | Right | |
+| network.cookie.lifetimePolicy | Center | Right | |
+| browser.cache.disk.enable | Center | Right | |
+| browser.cache.memory.enable | Center | Right | |
+| browser.cache.disk_cache_ssl | Center | Right | |
+| signon.rememberSignons | Center | Right | |
+| browser.history_expire_days | Center | Right | |
+| browser.history_expire_sites | Center | Right | |
+| browser.sessionstore.enabled| Center | Right | |
+| browser.history_expire_visit | Center | Right | |
+| browser.download.manager.retention | Center | Right | |
+| browser.formfill.enable | Center | Right | |
+| browser.formfill.expire_day | Center | Right | |
+| browser.sessionstore.privacy_leve | Center | Right | |
+| browser.helperApps.deleteTempFileOnExit | Center | Right | |
+| browser.pagethumbnails.capturing_disabled | Center | Right | |
