@@ -1,0 +1,33 @@
+HTML5 / APIs / DOM Settings 
+
+The following changes are made to this section
+
+```
+user_pref("geo.enabled", false);
+user_pref("media.peerconnection.ice.default_address_only", true);
+user_pref("media.peerconnection.enabled", false);
+user_pref("media.navigator.enabled", false);
+user_pref("dom.battery.enabled", false);
+user_pref("dom.telephony.enabled", false);
+user_pref("beacon.enabled", false);
+user_pref("dom.event.clipboardevents.enabled", false);
+user_pref("dom.enable_performance", false);
+user_pref("media.webspeech.recognition.enable",	false);
+user_pref("media.getusermedia.screensharing.enabled", false);
+user_pref("device.sensors.enabled", false);
+user_pref("browser.send_pings",	false);
+user_pref("browser.send_pings.require_same_host", true);
+//user_pref("dom.indexedDB.enabled", true);
+user_pref("dom.gamepad.enabled", false);
+user_pref("dom.vr.enabled", false);
+user_pref("dom.webnotifications.enabled", false);
+user_pref("webgl.disabled", true);
+//user_pref("pdfjs.enableWebGL", false);
+```
+
+
+
+| Pref| Explanation   | Link | Firefox Version |
+| :--- | :----: | :----: | ----: |
+| Cell | Cell   | Cell  | |
+| Left | Center | Right | | 
