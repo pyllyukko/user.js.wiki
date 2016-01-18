@@ -31,7 +31,7 @@ Caching related stuff belongs in here.
 CIPHERS
 ---------
 
-This section lowers the attacks against weak Ciphers (like e.g. RC4](https://blog.mozilla.org/security/2015/09/11/deprecating-the-rc4-cipher/)). 
+This section lowers the attacks against weak Ciphers (like e.g. [RC4](https://blog.mozilla.org/security/2015/09/11/deprecating-the-rc4-cipher/)). 
 
 Extensions & Plugins
 ---------
