@@ -22,5 +22,15 @@ user_pref("network.cookie.thirdparty.sessionOnly", true);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| network.negotiate-auth.allow-insecure-ntlm-v1 | Cell   | Cell  | |
+| network.negotiate-auth.allow-insecure-ntlm-v1-https | Center | Right | | 
+| security.csp.experimentalEnabled | Cell   | Cell  | |
+| security.csp.enable | Center | Right | | 
+| security.sri.enable | Cell   | Cell  | |
+| privacy.donottrackheader.enabled | Center | Right | | 
+| network.http.sendRefererHeader | Cell   | Cell  | |
+| network.http.referer.spoofSource | Center | Right | | 
+| network.http.sendSecureXSiteReferre | Cell   | Cell  | |
+| network.cookie.cookieBehavior | Center | Right | | 
+| network.cookie.thirdparty.sessionOnly | Cell   | Cell  | |
+| general.useragent.override | Center | Right | | 
