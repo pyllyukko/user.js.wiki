@@ -3,7 +3,7 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+```javascript
 user_pref("network.prefetch-next",		false);
 user_pref("browser.search.geoip.url",		"");
 user_pref("network.dns.disablePrefetch",		true);
