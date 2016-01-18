@@ -78,6 +78,7 @@ UI related
 
 
 ToDo:
-* Alphabetical order 
+* Alphabetical order (but not for category since it should stick with user.js entrys)
 * Add explanation of each category to give an overview
+* Add issue tracker ID + obsolete warnings to tables
 * ... add more content
