@@ -1,7 +1,7 @@
 **Welcome to the user.js wiki!**
 
 
-This Wiki is designed to explain the changes that are made by user.js and gives you a small documentation/overview of it. 
+This Wiki is designed to explain the changes that are made by user.js and gives you a small documentation/overview of it's changes. 
 
 :exclamation: Before you report any bug/problem [please rad our guidelines for contribution](https://github.com/pyllyukko/user.js/blob/master/CONTRIBUTING.md). :exclamation: 
 
