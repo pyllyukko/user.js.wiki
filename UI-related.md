@@ -4,7 +4,9 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+
+
+```JavaScript
 //user_pref("dom.event.contextmenu.enabled", false);
 user_pref("browser.download.folderList", 2);
 user_pref("browser.download.useDownloadDir", false);
@@ -24,7 +26,6 @@ user_pref("browser.shell.checkDefaultBrowser", false);
 user_pref("security.ssl.warn_missing_rfc5746", 1):
 user_pref("security.ask_for_password", 0);
 ```
-
 
 
 | Pref| Explanation   | Link | Firefox Version |
