@@ -15,7 +15,7 @@ Index
 * [Firefox exploits](#firefox-exploits)
 * [Firefox features and components](#firefox-features-and-components)
 * [Firefox vulnerabilities](#firefox-vulnerabilities)
-* [For developers](#for-developers)
+* [Local Dom Storage](#local-dom-storage)
 * [HTML5 APIs DOM](#html5-apis-dom)
 * [HTTP](#https)
 * [Misc](#misc)
@@ -41,7 +41,7 @@ Firefox autoconnections
 
 Firefox exploits
 ---------
-
+* (**optional**) This section is to inform about known Firefox Exploits. It's not stored into the user.js.
 
 Firefox features and components
 ---------
@@ -49,11 +49,12 @@ Firefox features and components
 
 Firefox vulnerabilities
 ---------
+* (**optional**) This section is to inform about known Firefox vulnerabilities. It's not stored into the user.js.
 
-
-For developers
+Local Dom Storage
 ---------
 
+* (**optional**) This section is to inform about known Firefox Local DOM Storage problem which e.g. affects the Mega addon or addon developers.. 
 
 HTML5 APIs DOM
 ---------
