@@ -114,5 +114,5 @@ user_pref("security.ssl3.rsa_aes_128_sha", true);
 | security.ssl3.rsa_aes_256_sha | Center | Right | | 
 | security.ssl3.rsa_aes_128_sha | Cell   | Cell  | |
 
-Research:
+**Research**:
 * [Mozilla Wiki Server Side TLS](https://wiki.mozilla.org/Security/Server_Side_TLS)
