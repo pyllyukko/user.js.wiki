@@ -26,5 +26,15 @@ user_pref("security.ssl.errorReporting.automatic", false);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| network.stricttransportsecurity.preloadlis | Cell   | Cell  | |
+| security.OCSP.enabled | Center | Right | | 
+| security.ssl.enable_ocsp_stapling | Cell   | Cell  | |
+| security.OCSP.require | Center | Right | | 
+| security.enable_tls_session_ticket | Cell   | Cell  | |
+| security.tls.version.min | Center | Right | | 
+| security.tls.version.max | Cell   | Cell  | |
+| security.enable_ssl3 | Center | Right | | 
+| security.cert_pinning.enforcement_level | Cell   | Cell  | |
+| security.ssl.treat_unsafe_negotiation_as_broken | Center | Right | | 
+| security.ssl.require_safe_negotiatio | Cell   | Cell  | |
+| security.ssl.errorReporting.automatic | Center | Right | | 
