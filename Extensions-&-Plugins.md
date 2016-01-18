@@ -5,7 +5,7 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+```javascript
 //user_pref("xpinstall.signatures.required", true);
 user_pref("extensions.getAddons.cache.enabled", false);
 user_pref("plugin.state.flash", 0);
