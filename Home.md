@@ -3,6 +3,8 @@
 
 This Wiki is designed tp explain the changes that are made by user.js and give you a small documentation/overview of it. 
 
+:exclamation: Before you report any bug/problem [please rad our guidelines for contribution](https://github.com/pyllyukko/user.js/blob/master/CONTRIBUTING.md) :exclamation: 
+
 Index
 -----
 
