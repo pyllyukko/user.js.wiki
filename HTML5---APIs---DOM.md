@@ -1,7 +1,7 @@
 This categorie affects:
 * HTML5 related options like _media.peerconnection.enabled_
 * API's (like _beacon_ which is introduced in Firefox API)
-* DOM related options like everything with _dom.*_
+* DOM related options like everything with _dom.*_ under about:config.
 
 
 The following changes are made to this section:
@@ -31,9 +31,9 @@ user_pref("webgl.disabled", true);
 
 
 
-| Pref| Explanation   | Link | Firefox Version |
+| Pref| Explanation | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| geo.enabled | Cell   | Cell  | |
+| [geo.enabled](http://www.mozilla.org/en-US/firefox/geolocation/) | Cell   | Cell  | |
 | media.peerconnection.ice.default_address_only | Center | Right | | 
 | media.peerconnection.enabled | Cell   | Cell  | |
 | media.navigator.enabled | Center | Right | | 
