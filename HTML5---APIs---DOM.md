@@ -52,4 +52,4 @@ user_pref("webgl.disabled", true);
 | [dom.vr.enabled](https://developer.mozilla.org/en-US/Firefox/Releases/36#Interfaces.2FAPIs.2FDOM) | Cell   | Cell  | |
 | [dom.webnotifications.enabled](https://developer.mozilla.org/en-US/docs/Web/API/notification) | Center | Right | | 
 | [webgl.disabled](http://www.contextis.com/resources/blog/webgl-new-dimension-browser-exploitation/) | Center | Right | | 
-| pdfjs.enableWebG | Center | Right | | 
+| pdfjs.enableWebGL | Center | Right | | 
