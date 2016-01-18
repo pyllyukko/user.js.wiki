@@ -1,7 +1,7 @@
 :exclamation: Since Firefox 32 [most of the weak ciphers are removed](https://bugzilla.mozilla.org/show_bug.cgi?id=799007) which makes most of the changes obsolete and are only persistent in case of you use an outdated release :exclamation: 
 
 This category affects:
-* [Cipher security](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/TLS_Cipher_Suite_Discovery)
+* [Cipher security](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/TLS_Cipher_Suite_Discovery) in Firefox to harden against known attacks.
 
 
 How can I test/debug?
