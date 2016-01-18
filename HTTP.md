@@ -20,17 +20,17 @@ user_pref("network.cookie.thirdparty.sessionOnly", true);
 
 
 
-| Pref| Explanation   | Link | Firefox Version |
+| Pref| Explanation | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| network.negotiate-auth.allow-insecure-ntlm-v1 | Cell   | Cell  | |
-| network.negotiate-auth.allow-insecure-ntlm-v1-https | Center | Right | | 
-| security.csp.experimentalEnabled | Cell   | Cell  | |
-| security.csp.enable | Center | Right | | 
-| security.sri.enable | Cell   | Cell  | |
-| privacy.donottrackheader.enabled | Center | Right | | 
-| network.http.sendRefererHeader | Cell   | Cell  | |
-| network.http.referer.spoofSource | Center | Right | | 
+| [network.negotiate-auth.allow-insecure-ntlm-v1](https://bugzilla.mozilla.org/show_bug.cgi?id=828183) | Cell   | Cell  | |
+| [network.negotiate-auth.allow-insecure-ntlm-v1-https](https://bugzilla.mozilla.org/show_bug.cgi?id=828183) | Center | Right | | 
+| [security.csp.experimentalEnabled](https://bugzilla.mozilla.org/show_bug.cgi?id=855326) | Cell   | Cell  | |
+| [security.csp.enable](https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Introducing_Content_Security_Polic) | Center | Right | | 
+| [security.sri.enable](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) | Cell   | Cell  | |
+| [privacy.donottrackheader.enabled](https://dnt-dashboard.mozilla.org) | Center | Right | | 
+| [network.http.sendRefererHeader](http://kb.mozillazine.org/Network.http.sendRefererHeader#0) | Cell   | Cell  | |
+| [network.http.referer.spoofSource](https://bugzilla.mozilla.org/show_bug.cgi?id=822869) | Center | Right | | 
 | network.http.sendSecureXSiteReferre | Cell   | Cell  | |
-| network.cookie.cookieBehavior | Center | Right | | 
-| network.cookie.thirdparty.sessionOnly | Cell   | Cell  | |
+| [network.cookie.cookieBehavior](http://kb.mozillazine.org/Network.cookie.cookieBehavior#1) | Center | Right | | 
+| [network.cookie.thirdparty.sessionOnly](http://kb.mozillazine.org/Network.cookie.thirdparty.sessionOnly) | Cell   | Cell  | |
 | general.useragent.override | Center | Right | | 
