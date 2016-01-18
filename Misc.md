@@ -30,5 +30,22 @@ user_pref("media.video_stats.enabled", false);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| camera.control.face_detection.enabled | Cell   | Cell  | |
+| browser.search.defaultenginename | Center | Right | | 
+| clipboard.autocopy | Cell   | Cell  | |
+| keyword.enabled | Center | Right | | 
+| browser.fixup.alternate.enabled | Cell   | Cell  | |
+| network.proxy.socks_remote_dns | Center | Right | | 
+| network.proxy.type | Cell   | Cell  | |
+| security.mixed_content.block_active_content | Center | Right | | 
+| security.mixed_content.block_display_conten | Cell   | Cell  | |
+| javascript.options.methodjit.chrome | Center | Right | | 
+| javascript.options.methodjit.content | Cell   | Cell  | |
+| network.jar.open-unsafe-types | Center | Right | | 
+| security.xpconnect.plugin.unrestricted | Cell   | Cell  | |
+| security.fileuri.strict_origin_policy | Center | Right | | 
+| browser.urlbar.filter.javascrip | Cell   | Cell  | |
+| browser.frames.enabled | Center | Right | | 
+| javascript.options.asmjs | Cell   | Cell  | |
+| gfx.font_rendering.opentype_svg.enable d| Center | Right | | 
+| media.video_stats.enabled | Center | Right | |
