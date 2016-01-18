@@ -33,5 +33,23 @@ user_pref("webgl.disabled", true);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| geo.enabled | Cell   | Cell  | |
+| media.peerconnection.ice.default_address_only | Center | Right | | 
+| media.peerconnection.enabled | Cell   | Cell  | |
+| media.navigator.enabled | Center | Right | | 
+| dom.battery.enabled | Cell   | Cell  | |
+| dom.telephony.enabled | Center | Right | | 
+| beacon.enabled | Cell   | Cell  | |
+| dom.event.clipboardevents.enabled | Center | Right | | 
+| dom.enable_performance | Cell   | Cell  | |
+| media.webspeech.recognition.enable | Center | Right | | 
+| media.getusermedia.screensharing.enabled | Cell   | Cell  | |
+| device.sensors.enabled | Center | Right | | 
+| browser.send_pings | Cell   | Cell  | |
+| browser.send_pings.require_same_host | Center | Right | | 
+| dom.indexedDB.enabled | Cell   | Cell  | |
+| dom.gamepad.enabled | Center | Right | | 
+| dom.vr.enabled | Cell   | Cell  | |
+| dom.webnotifications.enabled | Center | Right | | 
+| webgl.disabled| Center | Right | | 
+| pdfjs.enableWebG | Center | Right | | 
