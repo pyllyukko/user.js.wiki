@@ -20,5 +20,11 @@ user_pref("extensions.blocklist.enabled", true);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| xpinstall.signatures.required | Cell   | Cell  | |
+| extensions.getAddons.cache.enabled | Center | Right | | 
+| plugin.state.flash | Cell   | Cell  | |
+| plugin.state.libgnome-shell-browser-plugin | Center | Right | | 
+| media.gmp-provider.enabled | Cell   | Cell  | |
+| plugins.click_to_play | Center | Right | | 
+| extensions.update.enabled | Cell   | Cell  | |
+| extensions.blocklist.enabled | Center | Right | | 
