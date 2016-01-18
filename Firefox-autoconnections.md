@@ -4,20 +4,20 @@ This category affects:
 The following changes are made to this section:
 
 ```javascript
-user_pref("network.prefetch-next",		false);
-user_pref("browser.search.geoip.url",		"");
-user_pref("network.dns.disablePrefetch",		true);
-user_pref("network.dns.disablePrefetchFromHTTPS",		true);
-user_pref("network.predictor.enabled",		false);
-user_pref("network.seer.enabled",		false);
-user_pref("browser.search.suggest.enabled",		false);
-user_pref("browser.urlbar.suggest.searches",		false);
-user_pref("browser.casting.enabled",		false);
-user_pref("media.gmp-gmpopenh264.enabled",		false);
-user_pref("media.gmp-manager.url",		"");
-user_pref("network.http.speculative-parallel-limit",		0);
-user_pref("browser.aboutHomeSnippets.updateUrl",		"");
-user_pref("browser.search.update",		false);
+user_pref("network.prefetch-next", false);
+user_pref("browser.search.geoip.url", "");
+user_pref("network.dns.disablePrefetch", true);
+user_pref("network.dns.disablePrefetchFromHTTPS", true);
+user_pref("network.predictor.enabled", false);
+user_pref("network.seer.enabled", false);
+user_pref("browser.search.suggest.enabled", false);
+user_pref("browser.urlbar.suggest.searches", false);
+user_pref("browser.casting.enabled", false);
+user_pref("media.gmp-gmpopenh264.enabled", false);
+user_pref("media.gmp-manager.url", "");
+user_pref("network.http.speculative-parallel-limit", 0);
+user_pref("browser.aboutHomeSnippets.updateUrl", "");
+user_pref("browser.search.update", false);
 ```
 
 
