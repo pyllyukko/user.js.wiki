@@ -6,7 +6,7 @@ This categorie affects:
 
 The following changes are made to this section:
 
-```
+```javascript
 user_pref("geo.enabled", false);
 user_pref("media.peerconnection.ice.default_address_only", true);
 user_pref("media.peerconnection.enabled", false);
