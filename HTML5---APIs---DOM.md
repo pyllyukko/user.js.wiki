@@ -1,6 +1,10 @@
-HTML5 / APIs / DOM Settings 
+This categorie affects:
+* HTML5 related options like _media.peerconnection.enabled_
+* API's (like _beacon_ which is introduced in Firefox API)
+* DOM related options like everything with _dom.*_
 
-The following changes are made to this section
+
+The following changes are made to this section:
 
 ```
 user_pref("geo.enabled", false);
