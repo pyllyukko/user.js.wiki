@@ -6,7 +6,7 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+```JavaScript
 user_pref("network.stricttransportsecurity.preloadlist", true);
 user_pref("security.OCSP.enabled", 1);
 user_pref("security.ssl.enable_ocsp_stapling", true);
@@ -20,7 +20,6 @@ user_pref("security.ssl.treat_unsafe_negotiation_as_broken", true);
 //user_pref("security.ssl.require_safe_negotiation", true);
 user_pref("security.ssl.errorReporting.automatic", false);
 ```
-
 
 
 | Pref| Explanation   | Link | Firefox Version |
