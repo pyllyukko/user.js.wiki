@@ -4,7 +4,7 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+```javascript
 user_pref("camera.control.face_detection.enabled", false);
 //user_pref("browser.search.defaultenginename",	"DuckDuckGo");
 user_pref("clipboard.autocopy",	false);
