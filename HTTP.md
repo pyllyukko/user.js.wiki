@@ -3,7 +3,7 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+```javascript
 user_pref("network.negotiate-auth.allow-insecure-ntlm-v1", false);
 //user_pref("network.negotiate-auth.allow-insecure-ntlm-v1-https", false);
 user_pref("security.csp.experimentalEnabled", true);
