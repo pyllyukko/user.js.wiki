@@ -31,7 +31,7 @@ user_pref("media.video_stats.enabled", false);
 | Pref| Explanation | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
 | camera.control.face_detection.enabled | Cell   | Cell  | |
-| browser.search.defaultenginename | DuckDuckGo search engine (optional)| Right | | 
+| [browser.search.defaultenginename](https://support.mozilla.org/en-US/questions/948134) | DuckDuckGo search engine (optional)| Right | | 
 | [clipboard.autocopy](http://kb.mozillazine.org/Clipboard.autocopy) | Cell   | Cell  | |
 | [keyword.enabled](http://kb.mozillazine.org/Keyword.enabled#Caveats) | Center | Right | | 
 | [browser.fixup.alternate.enabled](http://www-archive.mozilla.org/docs/end-user/domain-guessing.html) | Cell   | Cell  | |
@@ -42,7 +42,7 @@ user_pref("media.video_stats.enabled", false);
 | [javascript.options.methodjit.chrome](https://secure.wikimedia.org/wikibooks/en/wiki/Grsecurity/Application-specific_Settings#Firefox_.28or_Iceweasel_in_Debian.29) | Center | Right | | 
 | [javascript.options.methodjit.content](https://secure.wikimedia.org/wikibooks/en/wiki/Grsecurity/Application-specific_Settings#Firefox_.28or_Iceweasel_in_Debian.29) | Cell   | Cell  | |
 | [network.jar.open-unsafe-types](// http://kb.mozillazine.org/Network.jar.open-unsafe-types) | Center | Right | | 
-| security.xpconnect.plugin.unrestricted | Disable Scripting of Plugins by JavaScript | Cell  | |
+| [security.xpconnect.plugin.unrestricted](http://forums.mozillazine.org/viewtopic.php?f=7&t=153889) | Disable Scripting of Plugins by JavaScript | Cell  | |
 | [security.fileuri.strict_origin_policy](http://kb.mozillazine.org/Security.fileuri.strict_origin_policy) | Center | Right | | 
 | [browser.urlbar.filter.javascript](http://kb.mozillazine.org/Browser.urlbar.filter.javascrip) | Cell   | Cell  | |
 | [browser.frames.enabled](https://bugzilla.mozilla.org/show_bug.cgi?id=729030) | Center | Right | | 
