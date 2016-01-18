@@ -1,8 +1,7 @@
 This category affects:
-* TLS
-* HTTPS 
-* OCSP
-
+* [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security)
+* [HTTPS](https://en.wikipedia.org/wiki/HTTP)
+* [OCSP](https://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol)
 
 
 The following changes are made to this section:
