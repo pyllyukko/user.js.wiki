@@ -116,3 +116,4 @@ user_pref("security.ssl3.rsa_aes_128_sha", true);
 
 **Research**:
 * [Mozilla Wiki Server Side TLS](https://wiki.mozilla.org/Security/Server_Side_TLS)
+* [Security in Mozilla Firefox](https://developer.mozilla.org/en-US/Firefox/Releases/2/Security_changes)
