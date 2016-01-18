@@ -24,5 +24,17 @@ user_pref("browser.search.update",		false);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| network.prefetch-next | Cell   | Cell  | |
+| browser.search.geoip.url | Center | Right | | 
+| network.dns.disablePrefetch | Cell   | Cell  | |
+| network.dns.disablePrefetchFromHTTPS | Center | Right | | 
+| network.predictor.enabled | Cell   | Cell  | |
+| network.seer.enabled | Center | Right | | 
+| browser.search.suggest.enabled | Cell   | Cell  | |
+| browser.urlbar.suggest.searches | Center | Right | | 
+| browser.casting.enabled | Cell   | Cell  | |
+| media.gmp-gmpopenh264.enabled | Center | Right | | 
+| media.gmp-manager.url | Cell   | Cell  | |
+| network.http.speculative-parallel-limit | Center | Right | | 
+| browser.aboutHomeSnippets.updateUrl | Cell   | Cell  | |
+| browser.search.update | Center | Right | | 
