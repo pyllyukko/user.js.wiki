@@ -3,7 +3,11 @@ This category affects:
 
 
 How can I test/debug?
-`tshark -t ad -n -i wlan0 -T text -V -R ssl.handshake`
+
+
+```HTML
+tshark -t ad -n -i wlan0 -T text -V -R ssl.handshake
+```
 
 
 The following changes are made to this section:
