@@ -14,7 +14,7 @@ tshark -t ad -n -i wlan0 -T text -V -R ssl.handshake
 
 The following changes are made to this section:
 
-```
+```javascript
 user_pref("security.ssl3.rsa_null_sha", false);
 user_pref("security.ssl3.rsa_null_md5", false);
 user_pref("security.ssl3.ecdhe_rsa_null_sha", false);
