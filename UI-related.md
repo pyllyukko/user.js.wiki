@@ -29,5 +29,21 @@ user_pref("security.ask_for_password", 0);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| Cell | Cell   | Cell  | |
-| Left | Center | Right | | 
+| dom.event.contextmenu.enabled | Cell   | Cell  | |
+| browser.download.folderList | Center | Right | | 
+| browser.download.useDownloadDir | Cell   | Cell  | |
+| browser.newtabpage.enabled | Center | Right | | 
+| browser.newtab.url | Cell   | Cell  | |
+| plugins.update.notifyUser | Center | Right | | 
+| plugins.hide_infobar_for_outdated_plugin | Cell   | Cell  | |
+| security.warn_entering_weak | Cell   | Cell  | |
+| network.IDN_show_punycode | Cell   | Cell  | |
+| browser.urlbar.autoFill | Center | Right | | 
+| browser.urlbar.autoFill.typed | Cell   | Cell  | |
+| browser.urlbar.maxRichResult | Center | Right | | 
+| layout.css.visited_links_enabled | Cell   | Cell  | |
+| browser.urlbar.autocomplete.enabled | Center | Right | | 
+| signon.autofillForms | Cell   | Cell  | |
+| browser.shell.checkDefaultBrowser | Center | Right | | 
+| security.ssl.warn_missing_rfc5746 | Cell   | Cell  | |
+| security.ask_for_password | Center | Right | | 
