@@ -38,7 +38,7 @@ user_pref("media.video_stats.enabled", false);
 | [network.proxy.socks_remote_dns](https://trac.torproject.org/projects/tor/wiki/doc/TorifyHOWTO/WebBrowsers) | Center | Right | | 
 | [network.proxy.type](http://kb.mozillazine.org/Network.proxy.type) | Cell   | Cell  | |
 | [security.mixed_content.block_active_content](https://developer.mozilla.org/en-US/docs/Site_Compatibility_for_Firefox_23#Non-SSL_contents_on_SSL_pages_are_blocked_by_default) | Center | Right | | 
-| [security.mixed_content.block_display_conten](https://blog.mozilla.org/tanvi/2013/04/10/mixed-content-blocking-enabled-in-firefox-23/) | Cell   | Cell  | 23 |
+| [security.mixed_content.block_display_content](https://blog.mozilla.org/tanvi/2013/04/10/mixed-content-blocking-enabled-in-firefox-23/) | Cell   | Cell  | 23 |
 | [javascript.options.methodjit.chrome](https://secure.wikimedia.org/wikibooks/en/wiki/Grsecurity/Application-specific_Settings#Firefox_.28or_Iceweasel_in_Debian.29) | Center | Right | | 
 | [javascript.options.methodjit.content](https://secure.wikimedia.org/wikibooks/en/wiki/Grsecurity/Application-specific_Settings#Firefox_.28or_Iceweasel_in_Debian.29) | Cell   | Cell  | |
 | [network.jar.open-unsafe-types](// http://kb.mozillazine.org/Network.jar.open-unsafe-types) | Center | Right | | 
