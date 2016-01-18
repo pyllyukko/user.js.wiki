@@ -5,7 +5,7 @@ This category affects:
 
 The following changes are made to this section:
 
-```
+```javascript
 user_pref("toolkit.telemetry.enabled", false);
 user_pref("toolkit.telemetry.unified", false);
 user_pref("experiments.supported", false);
