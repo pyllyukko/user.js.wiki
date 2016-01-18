@@ -24,17 +24,17 @@ user_pref("browser.search.update",		false);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| network.prefetch-next | Cell   | Cell  | |
-| browser.search.geoip.url | Center | Right | | 
-| network.dns.disablePrefetch | Cell   | Cell  | |
-| network.dns.disablePrefetchFromHTTPS | Center | Right | | 
-| network.predictor.enabled | Cell   | Cell  | |
-| network.seer.enabled | Center | Right | | 
-| browser.search.suggest.enabled | Cell   | Cell  | |
+| [network.prefetch-next](http://kb.mozillazine.org/Network.prefetch-next) | Cell   | Cell  | |
+| [browser.search.geoip.url](https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections#w_geolocation-for-default-search-engine) | Center | Right | | 
+| [network.dns.disablePrefetch](http://kb.mozillazine.org/Network.dns.disablePrefetch) | Cell   | Cell  | |
+| [network.dns.disablePrefetchFromHTTPS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Controlling_DNS_prefetching) | Center | Right | | 
+| [network.predictor.enabled](https://wiki.mozilla.org/Privacy/Reviews/Necko) | Cell   | Cell  | |
+| [network.seer.enabled](https://wiki.mozilla.org/Privacy/Reviews/Necko#Principle:_Real_Choice) | Center | Right | | 
+| [browser.search.suggest.enabled](http://kb.mozillazine.org/Browser.search.suggest.enabled) | Cell   | Cell  | |
 | browser.urlbar.suggest.searches | Center | Right | | 
-| browser.casting.enabled | Cell   | Cell  | |
-| media.gmp-gmpopenh264.enabled | Center | Right | | 
-| media.gmp-manager.url | Cell   | Cell  | |
-| network.http.speculative-parallel-limit | Center | Right | | 
-| browser.aboutHomeSnippets.updateUrl | Cell   | Cell  | |
-| browser.search.update | Center | Right | | 
+| [browser.casting.enabled](https://bugzil.la/1111967) | Cell   | Cell  | |
+| [media.gmp-gmpopenh264.enabled](https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections#w_media-capabilities) | Center | Right | | 
+| [media.gmp-manager.url](http://andreasgal.com/2014/10/14/openh264-now-in-firefox/) | Cell   | Cell  | |
+| [network.http.speculative-parallel-limit](https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections#w_speculative-pre-connections) | Center | Right | | 
+| [browser.aboutHomeSnippets.updateUrl](https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections#w_mozilla-content) | Cell   | Cell  | |
+| [browser.search.update](https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections#w_auto-update-checking) | Center | Right | | 
