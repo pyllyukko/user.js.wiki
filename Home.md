@@ -21,7 +21,7 @@ Index
 * [Misc](#misc)
 * [TLS HTTPS OCSP](#tls-https-ocsp)
 * [UI related](#ui-related)
-
+* [License](#license)
 
 Caching
 ---------
@@ -91,6 +91,10 @@ UI related
 ---------
 
 All settings which affects the user interface of Firefox and it's behavior. 
+
+License
+---------
+
 
 
 ToDo:
