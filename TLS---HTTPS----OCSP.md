@@ -26,15 +26,15 @@ user_pref("security.ssl.errorReporting.automatic", false);
 
 | Pref| Explanation   | Link | Firefox Version |
 | :--- | :----: | :----: | ----: |
-| network.stricttransportsecurity.preloadlis | Cell   | Cell  | |
-| security.OCSP.enabled | Center | Right | | 
+| [network.stricttransportsecurity.preloadlist](https://wiki.mozilla.org/Privacy/Features/HSTS_Preload_List) | Cell   | Cell  | |
+| [security.OCSP.enabled](https://blog.mozilla.org/security/2013/07/29/ocsp-stapling-in-firefox) | Center | Right | | 
 | security.ssl.enable_ocsp_stapling | Cell   | Cell  | |
 | security.OCSP.require | Center | Right | | 
-| security.enable_tls_session_ticket | Cell   | Cell  | |
-| security.tls.version.min | Center | Right | | 
+| [security.enable_tls_session_ticket](https://www.blackhat.com/us-13/briefings.html#NextGen) | Cell   | Cell  | |
+| [security.tls.version.min](http://kb.mozillazine.org/Security.tls.version.max) | Center | Right | | 
 | security.tls.version.max | Cell   | Cell  | |
 | security.enable_ssl3 | Center | Right | | 
-| security.cert_pinning.enforcement_level | Cell   | Cell  | |
-| security.ssl.treat_unsafe_negotiation_as_broken | Center | Right | | 
-| security.ssl.require_safe_negotiatio | Cell   | Cell  | |
-| security.ssl.errorReporting.automatic | Center | Right | | 
+| [security.cert_pinning.enforcement_level](https://wiki.mozilla.org/SecurityEngineering/Public_Key_Pinning#How_to_use_pinning) | Cell   | Cell  | |
+| [security.ssl.treat_unsafe_negotiation_as_broken](https://wiki.mozilla.org/Security:Renegotiation#security.ssl.treat_unsafe_negotiation_as_broken) | Center | Right | | 
+| [security.ssl.require_safe_negotiation](https://wiki.mozilla.org/Security:Renegotiation#security.ssl.require_safe_negotiation) | Cell   | Cell  | |
+| [security.ssl.errorReporting.automatic](https://support.mozilla.org/en-US/kb/certificate-pinning-reports) | Center | Right | | 
