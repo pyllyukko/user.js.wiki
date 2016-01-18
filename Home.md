@@ -19,3 +19,62 @@ Index
 * [Misc](#misc)
 * [TLS HTTPS OCSP](#tls-https-ocsp)
 * [UI related](#ui-related)
+
+
+Caching
+---------
+
+
+CIPHERS
+---------
+
+
+Extensions & Plugins
+---------
+
+
+Firefox autoconnections
+---------
+
+
+Firefox exploits
+---------
+
+
+Firefox features and components
+---------
+
+
+Firefox vulnerabilities
+---------
+
+
+For developers
+---------
+
+
+HTML5 APIs DOM
+---------
+
+
+HTTP
+---------
+
+
+Misc
+---------
+
+
+TLS HTTPS OCSP
+---------
+
+
+UI related
+---------
+
+
+
+ToDo:
+* Alphabetical order 
+* Add explanation of each category to give an overview
+* ... add more content
