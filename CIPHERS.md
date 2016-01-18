@@ -1,5 +1,5 @@
 This category affects:
-* Cipher security
+* [Cipher security](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/TLS_Cipher_Suite_Discovery)
 
 
 How can I test/debug?
@@ -68,3 +68,7 @@ user_pref("security.ssl3.rsa_aes_128_sha", true);
 | :--- | :----: | :----: | ----: |
 | Cell | Cell   | Cell  | |
 | Left | Center | Right | | 
+
+
+Reference:
+* [Mozilla Wiki Server Side TLS](https://wiki.mozilla.org/Security/Server_Side_TLS)
