@@ -1,7 +1,7 @@
 This category affects:
-* [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security)
+* [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) - Disable [TLS session tickets](https://www.blackhat.com/us-13/archives.html#NextGen)
 * [HTTPS](https://en.wikipedia.org/wiki/HTTP)
-* [OCSP](https://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol)
+* [OCSP](https://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol) - Enforces [public key pinning](https://wiki.mozilla.org/SecurityEngineering/Public_Key_Pinning)
 
 
 The following changes are made to this section:
