@@ -1,7 +1,8 @@
 This category affects:
-* Data which are collected during the browsing session (Session Management)
+* Permanently enables [private browsing mode](https://support.mozilla.org/en-US/kb/Private%20Browsing)
+* Data which are collected during the browsing session (Session Management) + Prevents Firefox from storing data filled in web page forms
 * Private Browsing related settings which are cleared after the Browser is shutdown
-* _privacy.*_ settings 
+* Disables the internal Firefox password manager 
 
 
 The following changes are made to this section:
