@@ -1,7 +1,7 @@
 This category affects:
-* Session Management
-* Private Browsing
-* Everything under _privacy.*_
+* Data which are collected during the browsing session (Session Management)
+* Private Browsing related settings which are cleared after the Browser is shutdown
+* _privacy.*_ settings 
 
 
 The following changes are made to this section:
