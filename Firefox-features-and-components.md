@@ -31,26 +31,26 @@ user_pref("browser.pocket.enabled", false);
 
 
 
-| Pref| Explanation | Link | Firefox Version |
-| :--- | :----: | :----: | ----: |
-| [toolkit.telemetry.enabled](https://wiki.mozilla.org/Platform/Features/Telemetry) | Cell | Cell  | |
-| [toolkit.telemetry.unified](https://gecko.readthedocs.org/en/latest/toolkit/components/telemetry/telemetry/preferences.html) | Center | Right | | 
-| [experiments.supported](https://wiki.mozilla.org/Telemetry/Experiments) | Cell | Cell  | |
-| experiments.enabled | Center | Right | | 
-| [privacy.trackingprotection.enabled](https://wiki.mozilla.org/Security/Tracking_protection) | Cell   | Cell  | |
-| [privacy.trackingprotection.pbmode.enabled](https://support.mozilla.org/en-US/kb/tracking-protection-pbm) | Center | Right | | 
-| [pdfjs.disabled](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-2743) | Cell   | Cell  | |
-| [datareporting.healthreport.uploadEnabled](https://support.mozilla.org/en-US/kb/firefox-health-report-understand-your-browser-perf) | Center | Right | | 
-| datareporting.healthreport.service.enabled | Cell   | Cell  | |
-| [datareporting.policy.dataSubmissionEnabled](https://gecko.readthedocs.org/en/latest/toolkit/components/telemetry/telemetry/preferences.html) | Center | Right | | 
-| [browser.newtabpage.enhanced](http://www.thewindowsclub.com/disable-remove-ad-tiles-from-firefox) | Cell   | Cell  | |
-| browser.newtab.preload | Center | Right | | 
-| [browser.newtabpage.directory.ping](https://wiki.mozilla.org/Tiles/Technical_Documentation#Ping) | Cell   | Cell  | |
-| [browser.newtabpage.directory.source](https://gecko.readthedocs.org/en/latest/browser/browser/DirectoryLinksProvider.html#browser-newtabpage-directory-source) | Center | Right | | 
-| [browser.selfsupport.url](https://wiki.mozilla.org/Advocacy/heartbeat) | Cell   | Cell  | |
-| [loop.enabled](https://wiki.mozilla.org/Loop) | Center | Right | | 
-| app.update.auto | Cell   | Cell  | |
-| [browser.safebrowsing.enabled](http://kb.mozillazine.org/Browser.safebrowsing.enabled) | Center | Right | | 
-| [browser.safebrowsing.malware.enabled](http://kb.mozillazine.org/Browser.safebrowsing.malware.enabled) | Center | Right | | 
-| [browser.safebrowsing.downloads.remote.enabled](https://wiki.mozilla.org/Security/Application_Reputation) | Center | Right | 39 | 
-| [browser.pocket.enabled](https://support.mozilla.org/en-US/kb/save-web-pages-later-pocket-firefox) | Center | Right | | 
+| Pref| Explanation | Link | Since Firefox Version | Deprecated since
+| :--- | :----: | :----: | :----: | ----: |
+| [toolkit.telemetry.enabled](https://wiki.mozilla.org/Platform/Features/Telemetry) | Cell | Cell  | | | 
+| [toolkit.telemetry.unified](https://gecko.readthedocs.org/en/latest/toolkit/components/telemetry/telemetry/preferences.html) | Center | Right | | | 
+| [experiments.supported](https://wiki.mozilla.org/Telemetry/Experiments) | Cell | Cell  | | | 
+| experiments.enabled | Center | Right | | | 
+| [privacy.trackingprotection.enabled](https://wiki.mozilla.org/Security/Tracking_protection) | Cell   | Cell  | | | 
+| [privacy.trackingprotection.pbmode.enabled](https://support.mozilla.org/en-US/kb/tracking-protection-pbm) | Center | Right | | | 
+| [pdfjs.disabled](https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2015-2743) | Cell   | Cell  | | | 
+| [datareporting.healthreport.uploadEnabled](https://support.mozilla.org/en-US/kb/firefox-health-report-understand-your-browser-perf) | Center | Right | | | 
+| datareporting.healthreport.service.enabled | Cell   | Cell  | | | 
+| [datareporting.policy.dataSubmissionEnabled](https://gecko.readthedocs.org/en/latest/toolkit/components/telemetry/telemetry/preferences.html) | Center | Right | | | 
+| [browser.newtabpage.enhanced](http://www.thewindowsclub.com/disable-remove-ad-tiles-from-firefox) | Cell | Cell  | | | 
+| browser.newtab.preload | Center | Right | | | 
+| [browser.newtabpage.directory.ping](https://wiki.mozilla.org/Tiles/Technical_Documentation#Ping) | Cell | Cell  | | | 
+| [browser.newtabpage.directory.source](https://gecko.readthedocs.org/en/latest/browser/browser/DirectoryLinksProvider.html#browser-newtabpage-directory-source) | Center | Right | | | 
+| [browser.selfsupport.url](https://wiki.mozilla.org/Advocacy/heartbeat) | Cell   | Cell  | | | 
+| [loop.enabled](https://wiki.mozilla.org/Loop) | Center | Right | | | 
+| app.update.auto | Cell | Cell  | | | 
+| [browser.safebrowsing.enabled](http://kb.mozillazine.org/Browser.safebrowsing.enabled) | Center | Right | | | 
+| [browser.safebrowsing.malware.enabled](http://kb.mozillazine.org/Browser.safebrowsing.malware.enabled) | Center | Right | | | 
+| [browser.safebrowsing.downloads.remote.enabled](https://wiki.mozilla.org/Security/Application_Reputation) | Center | Right | 39 | | 
+| [browser.pocket.enabled](https://support.mozilla.org/en-US/kb/save-web-pages-later-pocket-firefox) | Center | Right | | | 
