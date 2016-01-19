@@ -18,7 +18,7 @@ user_pref("extensions.blocklist.enabled", true);
 
 
 
-| Pref| Explanation   | Link | Firefox Version | Deprecated since 
+| Pref| Ticket ID | Notice | Firefox Version | Deprecated since 
 | :--- | :----: | :----: | :----: | ----: |
 | xpinstall.signatures.required | Cell   | Cell  | 40 | |
 | [extensions.getAddons.cache.enabled](https://blog.mozilla.org/addons/how-to-opt-out-of-add-on-metadata-updates/) | Center | Right | |  |
