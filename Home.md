@@ -12,7 +12,7 @@ Index
 * [CIPHERS](#ciphers)
 * [Extensions & Plugins](#extensions-&-plugins)
 * [Firefox autoconnections](#firefox-autoconnections)
-* [Firefox exploits](#firefox-exploits)
+* [Firefox exploits & vulnerabilities](#firefox-exploits-&-vulnerabilities)
 * [Firefox features and components](#firefox-features-and-components)
 * [Firefox vulnerabilities](#firefox-vulnerabilities)
 * [Local Dom Storage](#local-dom-storage)
@@ -45,7 +45,7 @@ Firefox autoconnections
 This is the section which changes the auto connection behavior which is e.g. done each start from Firefox.
 
 
-Firefox exploits
+Firefox exploits & vulnerabilities
 ---------
 * (**optional**) This section is to inform about known Firefox Exploits. It's not stored into the user.js.
 
@@ -53,10 +53,6 @@ Firefox features and components
 ---------
 
 Here are settings which directly affects Firefox integrated features and components that are available for everyone. 
-
-Firefox vulnerabilities
----------
-* (**optional**) This section is to inform about known Firefox vulnerabilities. It's not stored into the user.js.
 
 Local Dom Storage
 ---------
