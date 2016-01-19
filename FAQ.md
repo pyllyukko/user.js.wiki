@@ -1,0 +1,14 @@
+Frequently asked questions (FAQ)
+=========================
+
+:warning: This FAQ is designed to answer the most common questions, please take your :watch: to read it before you ask anything. :warning:
+
+<a name="FAQ1"></a>
+##### (1) Why are obsolete/deprecated entry's in the user.js file included?
+
+> In case you want to use an older Firefox version (e.g. for test reasons) and normally it doesn't _hurt_ your browser if there are old about:config prefs present. 
+
+<a name="FAQ2"></a>
+##### (2) I added the user.js and now plugin/addon/extension xyz is not working anymore, how can I fix it?
+
+> Please help us by reporting any issue which is addon/plugin related over [this thread](https://github.com/pyllyukko/user.js/issues/100) to get an fast/clean overview which addon might not work or have known problems.
