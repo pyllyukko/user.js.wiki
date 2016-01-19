@@ -1,7 +1,7 @@
 This category affects:
 * Session Management
 * Private Browsing
-* Everything with privacy.*
+* Everything under _privacy.*_
 
 
 The following changes are made to this section:
@@ -41,8 +41,8 @@ user_pref("browser.pagethumbnails.capturing_disabled", true);
 
 
 
-| Pref| Explanation   | Link | Firefox Version | Deprecated since 
-| :--- | :----: | :----: | : ----: |
+| Pref| Explanation | Link | Firefox Version | Deprecated since 
+| :--- | :----: | :----: | :----: | ----: | 
 | [browser.sessionstore.postdata](http://kb.mozillazine.org/Browser.sessionstore.postdata) | Cell   | Cell  | | |
 | [browser.sessionstore.enabled](http://kb.mozillazine.org/Browser.sessionstore.enabled) | Center | Right | |  |
 | [browser.cache.offline.enable](http://kb.mozillazine.org/Browser.cache.offline.enable) | Center | Right | | |
