@@ -18,13 +18,13 @@ user_pref("extensions.blocklist.enabled", true);
 
 
 
-| Pref| Value (default) | Ticket ID | Firefox Version | Deprecated since 
-| :--- | :----: | :----: | :----: | ----: |
-| [xpinstall.signatures.required](https://wiki.mozilla.org/Addons/Extension_Signing) | Cell   | Cell  | 40 | |
-| [extensions.getAddons.cache.enabled](https://blog.mozilla.org/addons/how-to-opt-out-of-add-on-metadata-updates/) | Center | Right | |  |
-| [plugin.state.flash](http://kb.mozillazine.org/Flash_plugin) | Cell   | Cell  | 23 | |
-| plugin.state.libgnome-shell-browser-plugin | Center | Right | |  |
-| [media.gmp-provider.enabled](http://forums.mozillazine.org/viewtopic.php?p=13845077&sid=28af2622e8bd8497b9113851676846b1#p13845077) | Cell   | Cell  | | |
-| [plugins.click_to_play](https://wiki.mozilla.org/Firefox/Click_To_Play) | Center | Right | |  |
-| [extensions.update.enabled](https://blog.mozilla.org/addons/how-to-turn-off-add-on-updates/) | Cell   | Cell  | | |
-| [extensions.blocklist.enabled](http://kb.mozillazine.org/Extensions.blocklist.enabled) | Center | Right | |  |
+| Link | Pref| Value (default) | Ticket ID | Firefox Version | Deprecated since 
+:--- | :--- | :----: | :----: | :----: | ----: |
+| | [xpinstall.signatures.required](https://wiki.mozilla.org/Addons/Extension_Signing) | Cell   | Cell  | 40 | |
+| | [extensions.getAddons.cache.enabled](https://blog.mozilla.org/addons/how-to-opt-out-of-add-on-metadata-updates/) | | Center | Right | |  |
+| | [plugin.state.flash](http://kb.mozillazine.org/Flash_plugin) | Cell   | Cell  | 23 | |
+| | plugin.state.libgnome-shell-browser-plugin | Center | Right | |  |
+| | [media.gmp-provider.enabled](http://forums.mozillazine.org/viewtopic.php?p=13845077&sid=28af2622e8bd8497b9113851676846b1#p13845077) | Cell   | Cell  | | |
+| | [plugins.click_to_play](https://wiki.mozilla.org/Firefox/Click_To_Play) | Center | Right | |  |
+| | [extensions.update.enabled](https://blog.mozilla.org/addons/how-to-turn-off-add-on-updates/) | Cell   | Cell  | | |
+| | [extensions.blocklist.enabled](http://kb.mozillazine.org/Extensions.blocklist.enabled) | Center | Right | |  |
