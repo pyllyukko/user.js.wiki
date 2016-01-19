@@ -1,5 +1,5 @@
 This category affects:
-* Everything which is plugin related like Adobe Flash, Silverlight, ... 
+* Everything which is (external) plugin related like [Adobe Flash](https://get.adobe.com/flashplayer/otherversions/), [Microsoft Silverlight](http://www.microsoft.com/silverlight/), ... 
 * Everything which is extension related like enabling _click-to-play_ or affecting the extension behavior.
 
 
