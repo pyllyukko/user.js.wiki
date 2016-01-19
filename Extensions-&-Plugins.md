@@ -20,7 +20,7 @@ user_pref("extensions.blocklist.enabled", true);
 
 | Link | Pref| Value (default) | Ticket ID | Firefox Version | Deprecated since 
 :--- | :--- | :----: | :----: | :----: | ----: |
-| | [xpinstall.signatures.required](https://wiki.mozilla.org/Addons/Extension_Signing) | Cell   | Cell  | 40 | |
+| [:link:](https://github.com/pyllyukko/user.js) | [xpinstall.signatures.required](https://wiki.mozilla.org/Addons/Extension_Signing) | Cell   | Cell  | 40 | |
 | | [extensions.getAddons.cache.enabled](https://blog.mozilla.org/addons/how-to-opt-out-of-add-on-metadata-updates/) | | Center | Right | |  |
 | | [plugin.state.flash](http://kb.mozillazine.org/Flash_plugin) | Cell   | Cell  | 23 | |
 | | plugin.state.libgnome-shell-browser-plugin | Center | Right | |  |
