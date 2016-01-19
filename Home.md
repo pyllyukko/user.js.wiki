@@ -11,6 +11,7 @@ Index
 * [Caching](#caching)
 * [CIPHERS](#ciphers)
 * [Extensions & Plugins](#extensions-&-plugins)
+* [FAQ](#faq)
 * [Firefox autoconnections](#firefox-autoconnections)
 * [Firefox exploits & vulnerabilities](#firefox-exploits-&-vulnerabilities)
 * [Firefox features and components](#firefox-features-and-components)
@@ -38,6 +39,10 @@ Extensions & Plugins
 
 This section changes the addons and extensions behavior to lower the attacks e.g. against Adobe Flash. 
 
+FAQ
+---------
+
+This answers the most frequency questions.
 
 Firefox autoconnections
 ---------
