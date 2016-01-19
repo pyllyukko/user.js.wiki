@@ -32,7 +32,7 @@ Caching related stuff belongs in here.
 CIPHERS
 ---------
 
-This section lowers the attacks against weak Ciphers (like e.g. [RC4](https://blog.mozilla.org/security/2015/09/11/deprecating-the-rc4-cipher/)). 
+This section tweaks the cipher suites used by Firefox. The idea is to support only the strongest ones with emphasis on forward secrecy, but without compromising compatibility with all those sites on the internet. As new crypto related flaws are discovered quite often, the cipher suites can be tweaked to mitigate these newly discovered threats.
 
 Extensions & Plugins
 ---------
