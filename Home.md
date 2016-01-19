@@ -96,6 +96,7 @@ All settings which affects the user interface of Firefox and it's behavior.
 License
 ---------
 
+User.js and all of the work is [under MIT license](https://github.com/pyllyukko/user.js/blob/master/LICENSE.txt) 2016 by pyllyukko.
 
 
 <ins>ToDo</ins>:
