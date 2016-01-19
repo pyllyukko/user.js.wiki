@@ -28,7 +28,7 @@ user_pref("security.ask_for_password", 0);
 ```
 
 
-| Pref| Explanation   | Link | Firefox Version | | Deprecated since
+| Pref| Explanation   | Link | Firefox Version | Deprecated since
 | :--- | :----: | :----: | :----: | ----: |
 | [dom.event.contextmenu.enabled](http://kb.mozillazine.org/About:config_entries) | Cell   | Cell  | | |
 | [browser.download.folderList](https://developer.mozilla.org/en-US/docs/Download_Manager_preferences) | Center | Right | |  |
