@@ -12,3 +12,8 @@ Frequently asked questions (FAQ)
 ##### (2) I added the user.js and now plugin/addon/extension xyz is not working anymore, how can I fix it?
 
 > Please help us by reporting any issue which is addon/plugin related over [this thread](https://github.com/pyllyukko/user.js/issues/100) to get an fast/clean overview which addon might not work or have known problems.
+
+<a name="FAQ3"></a>
+##### (3) What are the project goals and does this file fix all security problems?
+
+> No the file isn't designed to fix everything (because it simply can't) so ensure you update your browser as soon as possible if a new update is available to not run into security problems. The main goal is well explained over the [Readme.md](https://github.com/pyllyukko/user.js/blob/master/README.md).
