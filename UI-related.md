@@ -1,5 +1,6 @@
 This category affects:
 * Everything which changes the Browser UI behavior like plugin update notification.
+* Don't [suggest any URLs](http://kb.mozillazine.org/Browser.urlbar.maxRichResults) while typing at the address bar.
 
 
 The following changes are made to this section:
