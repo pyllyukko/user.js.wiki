@@ -100,8 +100,8 @@ User.js and all of the work is [under MIT license](https://github.com/pyllyukko/
 
 
 <ins>ToDo</ins>:
-* Alphabetical order of settings/config?
-* Add explanation of each category to give an overview what it change
-* Add known issue tracker ID's
-* Add or merge within readme/wiki the [ultimate privacy checklist](http://www.ghacks.net/2015/12/28/the-ultimate-online-privacy-test-resource-list/)
-* ... add more content
+- [ ] Alphabetical order of settings/config?
+- [ ] Add explanation of each category to give an overview what it change
+- [ ] Add known issue tracker ID's
+- [ ] Add or merge within readme/wiki the [ultimate privacy checklist](http://www.ghacks.net/2015/12/28/the-ultimate-online-privacy-test-resource-list/)
+- [ ]  ... add more content
