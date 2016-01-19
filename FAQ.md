@@ -21,4 +21,9 @@ Frequently asked questions (FAQ)
 <a name="FAQ4"></a>
 ##### (4) Will there be an official addon?
 
-> It's [planed](https://github.com/pyllyukko/user.js/issues/25) but not yet ready for the mass. It's done if it's done. 
+> It's [planed](https://github.com/pyllyukko/user.js/issues/25) but not yet ready for the mass. It's done when it's done. 
+
+<a name="FAQ5"></a>
+##### (5) How can I lock my preference to not gets overridden by Firefox?
+
+> It's explained over [here](http://kb.mozillazine.org/Locking_preferences). 
