@@ -63,7 +63,7 @@ user_pref("browser.pagethumbnails.capturing_disabled", true);
 | [browser.cache.disk.enable](http://kb.mozillazine.org/Browser.cache.disk.enable) | Center | Right | | |
 | [browser.cache.memory.enable](http://kb.mozillazine.org/Browser.cache.memory.enable) | Center | Right | | |
 | [browser.cache.disk_cache_ssl](http://kb.mozillazine.org/Browser.cache.disk_cache_ssl) | Center | Right | | |
-| signon.rememberSignons | Center | Right | | |
+| [signon.rememberSignons](http://kb.mozillazine.org/Signon.autofillForms) | Center | Right | | |
 | [browser.history_expire_days](http://kb.mozillazine.org/Browser.history_expire_days) | Center | Right | | |
 | [browser.history_expire_sites](http://kb.mozillazine.org/Browser.history_expire_sites) | Center | Right | | |
 | browser.sessionstore.enabled | Center | Right | | |
