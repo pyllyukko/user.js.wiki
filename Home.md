@@ -93,8 +93,8 @@ License
 
 
 
-ToDo:
-* Alphabetical order (but not for category since it should stick with user.js entry's)
-* Add explanation of each category to give an overview
-* Add issue tracker ID + obsolete warnings to tables
+<ins>ToDo</ins>:
+* Alphabetical order of settings/config?
+* Add explanation of each category to give an overview what it change
+* Add known issue tracker ID's
 * ... add more content
