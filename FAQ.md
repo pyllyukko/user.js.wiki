@@ -16,4 +16,4 @@ Frequently asked questions (FAQ)
 <a name="FAQ3"></a>
 ##### (3) What are the project goals and does this file fix all security problems?
 
-> No the file isn't designed to fix everything (because it simply can't) so ensure you update your browser as soon as possible if a new update is available to not run into security problems. The main goal is well explained over the [Readme.md](https://github.com/pyllyukko/user.js/blob/master/README.md).
+> No, the user.js file isn't designed to fix everything (because it simply can't), just ensure you update your browser as soon as possible if a new update is available to not run into _known_ security problems. The main goal is entire project is well explained over the official [Readme.md](https://github.com/pyllyukko/user.js/blob/master/README.md).
