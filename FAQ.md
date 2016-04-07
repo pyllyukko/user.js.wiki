@@ -27,3 +27,8 @@ Frequently asked questions (FAQ)
 ##### (5) How can I lock my preference to not gets overridden by Firefox?
 
 > It's explained over [here](http://kb.mozillazine.org/Locking_preferences). 
+
+<a name="FAQ6"></a>
+##### (6) Is Android (FF) supported?
+
+> Some about:config stuff is similar but some are in the Desktop version not avbl. because e.g. on Desktop there are not e.g. Wifi specific settings visible. If you found something, [feel free to submit](https://github.com/pyllyukko/user.js/blob/master/CONTRIBUTING.md). 
