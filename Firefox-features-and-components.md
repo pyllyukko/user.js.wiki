@@ -49,6 +49,7 @@ user_pref("browser.pocket.enabled", false);
 | [browser.newtabpage.directory.ping](https://wiki.mozilla.org/Tiles/Technical_Documentation#Ping) | Cell | Cell  | | | 
 | [browser.newtabpage.directory.source](https://gecko.readthedocs.org/en/latest/browser/browser/DirectoryLinksProvider.html#browser-newtabpage-directory-source) | Center | Right | | | 
 | [browser.selfsupport.url](https://wiki.mozilla.org/Advocacy/heartbeat) | Cell   | Cell  | | | 
+| [loop.logDomains](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/) | Cell   | Cell  | 45 | |
 | [loop.enabled](https://wiki.mozilla.org/Loop) | Center | Right | | | 
 | app.update.auto | Cell | Cell  | | | 
 | [browser.safebrowsing.enabled](http://kb.mozillazine.org/Browser.safebrowsing.enabled) | Center | Right | | | 
