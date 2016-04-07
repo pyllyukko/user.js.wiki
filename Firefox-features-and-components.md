@@ -21,6 +21,7 @@ user_pref("browser.newtab.preload", false);
 user_pref("browser.newtabpage.directory.ping", "");
 user_pref("browser.newtabpage.directory.source", "data:text/plain,{}");
 user_pref("browser.selfsupport.url", "");
+user_pref("loop.logDomains", false);
 //user_pref("loop.enabled", false);
 //user_pref("app.update.auto", true);
 user_pref("browser.safebrowsing.enabled", true);
