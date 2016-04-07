@@ -6,7 +6,7 @@ Frequently asked questions (FAQ)
 <a name="FAQ1"></a>
 ##### (1) Why are obsolete/deprecated entry's in the user.js file included?
 
-> In case you want to use an older Firefox version (e.g. for test reasons) and normally it doesn't _hurt_ your browser if there are old about:config prefs present. 
+> In case you want to use an older Firefox version (e.g. for test reasons) and normally it doesn't _hurt_ your browser if there are old about:config preferences present. 
 
 <a name="FAQ2"></a>
 ##### (2) I added the user.js and now plugin/addon/extension xyz is not working anymore, how can I fix it?
@@ -31,4 +31,4 @@ Frequently asked questions (FAQ)
 <a name="FAQ6"></a>
 ##### (6) Is Android (FF) supported?
 
-> Some about:config stuff is similar but some are in the Desktop version not avbl. because e.g. on Desktop there are not e.g. Wifi specific settings visible. If you found something, [feel free to submit](https://github.com/pyllyukko/user.js/blob/master/CONTRIBUTING.md). 
+> Some about:config stuff is similar but some are in the Desktop version not visible e.g. Wifi related settings. If you found something, [feel free to submit](https://github.com/pyllyukko/user.js/blob/master/CONTRIBUTING.md). 
