@@ -1,3 +1,5 @@
+**The wiki is frozen and will be deleted soon, see https://github.com/pyllyukko/user.js/issues/220**
+
 **Welcome to the user.js wiki!**
 
 
